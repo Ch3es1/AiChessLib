@@ -1,0 +1,21 @@
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2026.12.19"]
+[Round "?"]
+[White "cergigglesworth"]
+[Black "QuietMiracle8"]
+[Result "1-0"]
+[TimeControl "600"]
+[WhiteElo "1607"]
+[BlackElo "1315"]
+[Termination "cergigglesworth won by checkmate"]
+[ECO "D02"]
+[EndTime "3:36:13 GMT+0000"]
+[Link "https://www.chess.com/game/live/190097948872?move=0"]
+
+1. Nf3 d5 2. d4 Bg4 3. h3 Bh5 4. c3 e6 5. Nbd2 Bd6 6. e4 c6 7. Qb3 b5 8. e5 Bc7
+9. Ng5 Qxg5 10. g4 Bg6 11. h4 Qe7 12. h5 Be4 13. f3 Bxf3 14. Nxf3 a5 15. c4 bxc4
+16. Qc2 Na6 17. b3 Nb4 18. Qb1 c5 19. bxc4 dxc4 20. Bxc4 Rb8 21. a3 Nc6 22. O-O
+Rxb1 23. Rxb1 cxd4 24. Bg5 Qc5 25. Rfc1 Qxa3 26. Rb3 Qxc1+ 27. Bxc1 Nb4 28. Bb5+
+Ke7 29. Kf1 Nh6 30. Bg5+ Kf8 31. Nxd4 Nxg4 32. Rc3 Bb6 33. Rc8+ Bd8 34. Rxd8#
+1-0
